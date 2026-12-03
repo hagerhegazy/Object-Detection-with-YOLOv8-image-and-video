@@ -4,6 +4,9 @@ Real-time object detection on images and video using a pretrained **YOLOv8n** mo
 
 <img width="1489" height="362" alt="custom_image_prediction" src="https://github.com/user-attachments/assets/88453a3e-b3ac-42f0-9e80-c92a78cfd2be" />
 
+<img width="1276" height="686" alt="image" src="https://github.com/user-attachments/assets/7ba6f957-244d-4815-83ab-2d725640712d" />
+
+
 *A busy street scene at the default confidence threshold. Detected: 10 persons, 3 bicycles, 8 cars, 1 bus.*
 
 ## What it does
