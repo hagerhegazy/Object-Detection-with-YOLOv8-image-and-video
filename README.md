@@ -46,16 +46,6 @@ The annotated video is saved by the last cell as `output.mp4`, with the same res
 https://github.com/<user>/<repo>/assets/... or [Watch the demo](assets/output.mp4) -->
 [Watch the demo](assets/output.mp4)
 
-## Repository contents
-
-```
-.
-├── Object_detection.ipynb   # full workflow
-└── assets/
-    ├── detected.jpg         # annotated sample image
-    └── output.mp4           # annotated video (add your file here)
-```
-
 ## Getting started
 
 ### Requirements
