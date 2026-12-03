@@ -2,12 +2,14 @@
 
 Real-time object detection on images and video using a pretrained **YOLOv8n** model from [Ultralytics](https://docs.ultralytics.com/). The notebook detects objects in a street photo, inspects the raw predictions, filters by confidence, and runs detection on a video, saving an annotated output video.
 
-<img width="1489" height="362" alt="custom_image_prediction" src="https://github.com/user-attachments/assets/88453a3e-b3ac-42f0-9e80-c92a78cfd2be" />
+<img width="1374" height="768" alt="detected" src="https://github.com/user-attachments/assets/de95215e-d17c-49c3-8082-cd53903c5ec0" />
+
+*A busy street scene at the default confidence threshold. Detected: 10 persons, 3 bicycles, 8 cars, 1 bus.*
+
 
 <img width="1276" height="686" alt="image" src="https://github.com/user-attachments/assets/7ba6f957-244d-4815-83ab-2d725640712d" />
 
-
-*A busy street scene at the default confidence threshold. Detected: 10 persons, 3 bicycles, 8 cars, 1 bus.*
+*A football match scened at the default confidence threshold. Detected: players.*
 
 ## What it does
 
