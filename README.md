@@ -11,6 +11,11 @@ Real-time object detection on images and video using a pretrained **YOLOv8n** mo
 
 *A football match scened at the default confidence threshold. Detected: players.*
 
+
+## Notebook
+(https://nbviewer.org/github/hagerhegazy/Object-Detection-with-YOLOv8-image-and-video/blob/main/Object_detection.ipynb)
+
+
 ## What it does
 
 | Step | Description |
